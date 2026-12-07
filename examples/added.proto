@@ -1,0 +1,5 @@
+syntax = "proto3";
+message Scan {
+  string barcode = 1;
+  optional int32 battery = 2;
+}
